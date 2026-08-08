@@ -1,0 +1,10 @@
+{
+  "project": "japanese-imports-llc",
+  "roles": {
+    "viewer": ["inventory.read", "suppliers.read"],
+    "editor": ["inventory.read", "suppliers.read", "inventory.write", "suppliers.write"],
+    "admin": ["*"]
+  },
+  "default_role": "viewer",
+  "audit_log": "logs/bde-audit.log"
+}

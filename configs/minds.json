@@ -1,0 +1,16 @@
+{
+  "minds": [
+    {
+      "name": "Lia",
+      "role": "chat",
+      "provider": "lia-cli",
+      "allowed_actions": ["inventory.read", "suppliers.read", "audit.read"]
+    },
+    {
+      "name": "engineer",
+      "role": "build",
+      "provider": "mind-map/selves/engineer.md",
+      "allowed_actions": ["inventory.read", "inventory.write", "suppliers.read", "suppliers.write", "audit.read"]
+    }
+  ]
+}
