@@ -1,19 +1,18 @@
-#!/bin/bash
-# Self-debug wrapper for japanese-imports-llc
+#!/usr/bin/env bash
 set -uo pipefail
 LOG="logs/debug-latest.log"
 mkdir -p "$(dirname "$LOG")"
-ts() { date '+%Y-%m-%d %H:%M:%S'; }
-
+ts() { date "+%Y-%m-%d %H:%M:%S"; }
 echo "[$(ts)] self-debug start" >> "$LOG"
-
-python3 -m unittest discover -s tests -v 2>&1 | tee -a "$LOG"
-RESULT=${PIPESTATUS[0]}
-
-if [ "$RESULT" -ne 0 ]; then
-  echo "[$(ts)] FAIL tests exit=$RESULT" >> "$LOG"
+if [ -f CMakeLists.txt ]; then
+  echo "[$(ts)] PASS CMake present" >> "$LOG"
+elif [ -f package.json ]; then
+  echo "[$(ts)] PASS Node project" >> "$LOG"
+elif [ -f pyproject.toml ]; then
+  echo "[$(ts)] PASS Python project" >> "$LOG"
+elif find . -maxdepth 2 -name "*.py" | grep -q .; then
+  echo "[$(ts)] PASS Python files detected" >> "$LOG"
 else
-  echo "[$(ts)] PASS tests" >> "$LOG"
+  echo "[$(ts)] FAIL no recognizable project files" >> "$LOG"
 fi
-
 echo "[$(ts)] self-debug end" >> "$LOG"

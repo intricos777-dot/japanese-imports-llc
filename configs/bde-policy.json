@@ -1,8 +1,8 @@
 {
-  "project": "japanese-imports-llc",
+  "project": "service",
   "roles": {
-    "viewer": ["inventory.read", "suppliers.read"],
-    "editor": ["inventory.read", "suppliers.read", "inventory.write", "suppliers.write"],
+    "viewer": ["read"],
+    "operator": ["read", "run", "logs.read"],
     "admin": ["*"]
   },
   "default_role": "viewer",

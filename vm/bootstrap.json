@@ -1,12 +1,11 @@
 {
-  "vm_name": "vm-jil",
-  "os": "zen",
+  "name": "service-vm",
   "memory_mb": 2048,
   "cpus": 2,
-  "shared_workspace": "/home/sin/Projects/japanese-imports-llc",
-  "guest_tools": [
-    "self-heal.sh",
-    "self-debug.sh",
-    "bde-patrol.sh"
+  "disk_gb": 20,
+  "os": "arch",
+  "bootstrap": [
+    "pacman -Syu --noconfirm",
+    "pacman -S --noconfirm python python-pip nodejs npm git"
   ]
 }
