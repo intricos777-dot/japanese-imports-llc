@@ -1,0 +1,12 @@
+{
+  "vm_name": "vm-jil",
+  "os": "zen",
+  "memory_mb": 2048,
+  "cpus": 2,
+  "shared_workspace": "/home/sin/Projects/japanese-imports-llc",
+  "guest_tools": [
+    "self-heal.sh",
+    "self-debug.sh",
+    "bde-patrol.sh"
+  ]
+}
