@@ -36,5 +36,25 @@
     "notes": "Test",
     "id": 4,
     "created_at": "2026-08-08T07:19:54.102753+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 5,
+    "created_at": "2026-08-08T07:20:12.294560+00:00"
+  },
+  {
+    "name": "Verify Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "verify@example.local",
+    "verified": true,
+    "notes": "verification test",
+    "id": 6,
+    "created_at": "2026-08-08T07:20:32.858663+00:00"
   }
 ]
