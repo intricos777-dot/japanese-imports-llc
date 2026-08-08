@@ -128,5 +128,18 @@
     "carrier": "TBD",
     "status": "draft",
     "created_at": "2026-08-08T08:11:56.266861+00:00"
+  },
+  {
+    "id": 11,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T08:12:59.029334+00:00"
   }
 ]
