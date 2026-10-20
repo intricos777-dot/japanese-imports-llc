@@ -1,3 +1,4 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Smoke tests for japanese-imports-llc shipment manifest."""
 import unittest
 import sys

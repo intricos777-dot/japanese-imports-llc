@@ -1,3 +1,4 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Local shipment manifest generator for import records."""
 from __future__ import annotations
 from pathlib import Path

@@ -1,3 +1,4 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Discover Japanese suppliers for drone robotics and chip sets from public sources."""
 from __future__ import annotations
 import json

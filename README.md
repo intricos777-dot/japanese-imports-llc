@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Japanese Imports LLC
 Local importer for Japanese and unique goods, antiques, and artifacts.
 Sells to the American market through compliant channels.
